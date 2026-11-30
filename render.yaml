@@ -42,7 +42,7 @@ services:
   - type: web
     name: econex-frontend
     runtime: static
-    region: singapore
+    
     plan: free
     rootDir: frontend
     buildCommand: npm install -g pnpm && pnpm install && pnpm build
@@ -67,7 +67,7 @@ services:
 # ── Managed PostgreSQL Database ───────────────────────────────────────────────
 databases:
   - name: econex-db
-    region: singapore
+    
     plan: free
     databaseName: kabadiwala_db
     user: kabadiwala
