@@ -3,7 +3,6 @@ services:
   - type: web
     name: econex-backend
     runtime: python
-    region: singapore  # closest to India (or change to ohio / frankfurt)
     plan: free
     rootDir: backend
     buildCommand: pip install -r requirements.txt
