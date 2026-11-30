@@ -1,0 +1,30 @@
+====================================================================
+        ECONEX AI E-WASTE CLASSIFIER — TEST EVALUATION REPORT        
+====================================================================
+Model Architecture  : EfficientNet-B0 (Transfer Learning)
+Primary Dataset     : E-Tadweer Image Dataset (ETID) [DOI: 10.17632/bndsgcspbx.1]
+Total Test Samples  : 44
+Overall Accuracy    : 65.91%
+Macro F1 Score      : 0.5884
+--------------------------------------------------------------------
+Category             | Precision  | Recall     | F1-Score   | Support 
+--------------------------------------------------------------------
+battery              | 0.75       | 0.75       | 0.75       | 4       
+cables               | 0.67       | 1.00       | 0.80       | 4       
+charger_adapter      | 0.00       | 0.00       | 0.00       | 3       
+keyboard             | 0.80       | 1.00       | 0.89       | 4       
+laptop               | 1.00       | 1.00       | 1.00       | 4       
+mobile_phone         | 0.50       | 0.75       | 0.60       | 4       
+monitor              | 1.00       | 0.33       | 0.50       | 3       
+mouse                | 0.75       | 0.75       | 0.75       | 4       
+other_ewaste         | 1.00       | 0.25       | 0.40       | 4       
+pcb                  | 0.67       | 1.00       | 0.80       | 4       
+printer              | 0.50       | 0.67       | 0.57       | 3       
+television           | 0.00       | 0.00       | 0.00       | 3       
+--------------------------------------------------------------------
+CRITICAL BUG RESOLUTION — LAPTOP vs. CHARGER ADAPTER:
+  Laptop misclassified as Charger Adapter : 0
+  Charger misclassified as Laptop         : 0
+  Laptop F1-Score                         : 1.00
+  Charger Adapter F1-Score                : 0.00
+====================================================================

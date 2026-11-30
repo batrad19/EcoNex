@@ -1,0 +1,12 @@
+{
+  "model_type": "Visual Waste-Site & E-Waste Dumping Detector",
+  "accuracy": 0.8571,
+  "macro_f1": 0.6597,
+  "classes": [
+    "clean_environment_no_dumping",
+    "ewaste_dumping_suspected",
+    "general_waste_dump",
+    "unclear_image"
+  ],
+  "architecture": "MobileNetV3-Small (Transfer Learning)"
+}

@@ -1,0 +1,14 @@
+{
+  "battery": 0,
+  "cables": 1,
+  "charger_adapter": 2,
+  "keyboard": 3,
+  "laptop": 4,
+  "mobile_phone": 5,
+  "monitor": 6,
+  "mouse": 7,
+  "other_ewaste": 8,
+  "pcb": 9,
+  "printer": 10,
+  "television": 11
+}

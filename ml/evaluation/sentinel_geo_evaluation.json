@@ -1,0 +1,193 @@
+{
+  "model_type": "Supervised Geographical Dumping Risk Classifier",
+  "champion_model": "XGBoost",
+  "best_macro_f1": 0.8245,
+  "feature_importances": [
+    {
+      "feature": "expected_complaints",
+      "importance": 0.3333
+    },
+    {
+      "feature": "past_violations",
+      "importance": 0.3161
+    },
+    {
+      "feature": "dist_to_authorized_recycler_km",
+      "importance": 0.1119
+    },
+    {
+      "feature": "dist_to_waterway_km",
+      "importance": 0.0597
+    },
+    {
+      "feature": "waste_sites_count",
+      "importance": 0.0455
+    },
+    {
+      "feature": "collection_frequency_per_week",
+      "importance": 0.0419
+    },
+    {
+      "feature": "dist_to_collection_center_km",
+      "importance": 0.0311
+    },
+    {
+      "feature": "total_waste_tonnage",
+      "importance": 0.025
+    },
+    {
+      "feature": "population_density",
+      "importance": 0.0193
+    },
+    {
+      "feature": "transit_corridor_dist_km",
+      "importance": 0.0162
+    },
+    {
+      "feature": "avg_dumpsite_acreage",
+      "importance": 0.0
+    },
+    {
+      "feature": "is_industrial",
+      "importance": 0.0
+    },
+    {
+      "feature": "monsoon_vulnerability_index",
+      "importance": 0.0
+    }
+  ],
+  "benchmarks": {
+    "LogisticRegression": {
+      "accuracy": 0.6774,
+      "macro_f1": 0.6418,
+      "weighted_f1": 0.6563,
+      "precision": 0.7132,
+      "recall": 0.6544,
+      "confusion_matrix": [
+        [
+          54,
+          4,
+          1,
+          0
+        ],
+        [
+          15,
+          52,
+          5,
+          0
+        ],
+        [
+          0,
+          15,
+          50,
+          3
+        ],
+        [
+          0,
+          0,
+          37,
+          12
+        ]
+      ]
+    },
+    "RandomForest": {
+      "accuracy": 0.6371,
+      "macro_f1": 0.6153,
+      "weighted_f1": 0.6186,
+      "precision": 0.7309,
+      "recall": 0.6187,
+      "confusion_matrix": [
+        [
+          54,
+          5,
+          0,
+          0
+        ],
+        [
+          7,
+          61,
+          4,
+          0
+        ],
+        [
+          0,
+          38,
+          29,
+          1
+        ],
+        [
+          0,
+          21,
+          14,
+          14
+        ]
+      ]
+    },
+    "GradientBoosting": {
+      "accuracy": 0.8226,
+      "macro_f1": 0.8235,
+      "weighted_f1": 0.8218,
+      "precision": 0.825,
+      "recall": 0.8314,
+      "confusion_matrix": [
+        [
+          50,
+          9,
+          0,
+          0
+        ],
+        [
+          5,
+          60,
+          7,
+          0
+        ],
+        [
+          0,
+          3,
+          48,
+          17
+        ],
+        [
+          0,
+          0,
+          3,
+          46
+        ]
+      ]
+    },
+    "XGBoost": {
+      "accuracy": 0.8226,
+      "macro_f1": 0.8245,
+      "weighted_f1": 0.8224,
+      "precision": 0.8246,
+      "recall": 0.8335,
+      "confusion_matrix": [
+        [
+          52,
+          7,
+          0,
+          0
+        ],
+        [
+          6,
+          55,
+          11,
+          0
+        ],
+        [
+          0,
+          0,
+          51,
+          17
+        ],
+        [
+          0,
+          0,
+          3,
+          46
+        ]
+      ]
+    }
+  }
+}
